@@ -1,0 +1,91 @@
+:root{
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --accent-color: #f39c12;
+    --dark-color: #2c3e50;
+    --light-color: #ecf0f1;
+    --text-dark: #2c3e50;
+    --text-light: #ecf0f1;
+    --bg-light: #ecf0f1;
+    --card-light: #ffffff;
+    --card-dark: #34495e;
+    --gradient: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --transition: all 0.4s ease;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-light);
+    background-color: #0e1020;
+    color: #e5e7eb;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    transition: var(--transition);
+    padding-top: 75px;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--text-dark);
+
+}
+
+.section-padding{
+    padding: 100px 0;
+}
+
+.section-title{
+    position: relative;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+.navbar{
+    padding: 13px 0;
+    transition: var(--transition);
+    background-color: var(--dark-color);
+}
+
+.navbar-brand {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.navbar .nav-link:focus,
+.navbar .nav-link:active,
+.navbar-toggler:focus,
+.navbar-toggler:active{
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+
+}
+.nav-link{
+    color: var(--text-light) !important;
+    font-weight: 500;
+    margin-right: 0 10px;
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-link:after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--accent-color);
+    transition: var(--transition);
+}
+
+.nav-link:hover::after{
+    width: 100%;
+}
+
