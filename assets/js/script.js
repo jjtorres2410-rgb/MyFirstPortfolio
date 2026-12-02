@@ -28,3 +28,9 @@ function type() {
 }
 
 type();
+
+document.querySelectorAll('.skill-card').forEach(function (card) {
+  card.addEventListener('click', function () {
+    card.classList.toggle('open');
+  });
+});

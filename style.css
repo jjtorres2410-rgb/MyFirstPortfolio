@@ -345,3 +345,115 @@ a{
     padding: 20px;
   }
 }
+
+/* ===== TECHNICAL SKILLS SECTION ===== */
+.skills-section {
+  --bg-dark: #141a2e;
+  background-color: var(--bg-dark);
+  padding: 80px 0;
+}
+
+.skills-title {
+  color: var(--accent, #ff4d5e);
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+.skills-line {
+  width: 50px;
+  height: 4px;
+  background-color: var(--accent, #ff4d5e);
+  border-radius: 2px;
+  margin: 12px 0 24px;
+}
+
+.skills-subtitle {
+  color: #a0a3b8;
+  margin-bottom: 16px;
+}
+
+.skills-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 36px;
+}
+
+.skills-category {
+  color: #a0a3b8;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 32px 0 14px;
+}
+
+/* Max width so the cards stay compact like the design */
+.skills-row {
+  max-width: 800px;
+}
+
+/* Cards */
+.skill-card {
+  height: 100%;
+  background-color: #1f2438;
+  border: 1px solid #2d3350;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  border-color: #7c8cf8;
+  box-shadow: 0 8px 20px rgba(124, 140, 248, 0.15);
+}
+
+.skill-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f1f1f8;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.skill-head i {
+  color: #8c9cff;
+  font-size: 1.1rem;
+}
+
+.skill-desc {
+  color: #c4c7d8;
+  font-size: 0.9rem;
+  margin: 10px 0 0;
+}
+
+/* Hidden text, shows when the card is clicked */
+.skill-more {
+  color: #a0a3b8;
+  font-size: 0.85rem;
+  margin: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s, opacity 0.3s, margin 0.3s;
+}
+
+.skill-card.open .skill-more {
+  max-height: 100px;
+  opacity: 1;
+  margin-top: 10px;
+}
+
+/* Labels */
+.skill-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  padding: 2px 10px;
+  border-radius: 20px;
+  border: 1px solid;
+}
+
+.tag-learning { color: #ffb066; border-color: #ffb066; }
+.tag-familiar { color: #8c9cff; border-color: #8c9cff; }
+.tag-basic    { color: #a0a3b8; border-color: #a0a3b8; }
