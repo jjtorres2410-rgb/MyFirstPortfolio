@@ -105,6 +105,9 @@ a{
 .nav-link:hover::after{
     width: 100%;
 }
+.nav-link:hover{
+    color: #ff4d5e !important;
+}
 
 /*Home Section*/
 .home-section {
@@ -457,3 +460,85 @@ a{
 .tag-learning { color: #ffb066; border-color: #ffb066; }
 .tag-familiar { color: #8c9cff; border-color: #8c9cff; }
 .tag-basic    { color: #a0a3b8; border-color: #a0a3b8; }
+
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  background-color: #0e1220;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.contact-title {
+  color: var(--accent, #ff4d5e);
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+.contact-line {
+  width: 50px;
+  height: 4px;
+  background-color: var(--accent, #ff4d5e);
+  border-radius: 2px;
+  margin: 12px auto 24px;
+}
+
+.contact-subtitle {
+  color: #a0a3b8;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.contact-row {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Cards (the whole card is a link) */
+.contact-card {
+  display: block;
+  height: 100%;
+  background-color: #1a1d2b;
+  border: 1px solid #2a2e3f;
+  border-radius: 14px;
+  padding: 28px 16px;
+  text-decoration: none;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  border-color: #7c8cf8;
+  box-shadow: 0 8px 20px rgba(124, 140, 248, 0.15);
+}
+
+.contact-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  background-color: #2c3150;
+  color: #8c9cff;
+  font-size: 1.4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.contact-card:hover .contact-icon {
+  background-color: #7c8cf8;
+  color: #0e1220;
+}
+
+.contact-card h3 {
+  color: #f1f1f8;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  color: #a0a3b8;
+  font-size: 0.85rem;
+  margin: 0;
+  overflow-wrap: anywhere; /* long emails and links wrap neatly */
+}
